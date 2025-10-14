@@ -1,0 +1,15 @@
+C:\workspace\C--start\atvidade_1\bin\Debug\net8.0\atvidade_1.exe
+C:\workspace\C--start\atvidade_1\bin\Debug\net8.0\atvidade_1.deps.json
+C:\workspace\C--start\atvidade_1\bin\Debug\net8.0\atvidade_1.runtimeconfig.json
+C:\workspace\C--start\atvidade_1\bin\Debug\net8.0\atvidade_1.dll
+C:\workspace\C--start\atvidade_1\bin\Debug\net8.0\atvidade_1.pdb
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.AssemblyInfoInputs.cache
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.AssemblyInfo.cs
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.csproj.CoreCompileInputs.cache
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.sourcelink.json
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.dll
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\refint\atvidade_1.dll
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.pdb
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\atvidade_1.genruntimeconfig.cache
+C:\workspace\C--start\atvidade_1\obj\Debug\net8.0\ref\atvidade_1.dll

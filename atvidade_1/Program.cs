@@ -86,6 +86,7 @@ Console.WriteLine($"o valor do imposto é: {imposto:F2}");
 #endregion
 
 #region questao 08
+/*
 int segundos, horas, minutos;
 Console.WriteLine("digite o tempo em segundos: ");
 segundos = int.Parse(Console.ReadLine()!);
@@ -93,7 +94,7 @@ horas = segundos / 3600;
 minutos = (segundos % 3600) / 60;
 segundos = segundos % 60;
 Console.WriteLine($"o tempo em horas, minutos e segundos é: {horas}h {minutos}m {segundos}s");
-
+*/
 #endregion
 
 #region questao 09
