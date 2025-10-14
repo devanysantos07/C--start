@@ -192,3 +192,10 @@ Console.Write("digite a terceira nota: ");
 n3 = double.Parse(Console.ReadLine()!);
 Console.WriteLine($"a media entre {n1}, {n2} e {n3} é: {(n1 + n2 + n3) / 3}");
 #endregion
+
+#region atv12
+float celcius;
+Console.Write("digite a temperatura em celcius: ");
+celcius = float.Parse(Console.ReadLine()!);
+Console.WriteLine($"a temperatura de {celcius}°C em fahrenheit é: {(celcius * 9 / 5) + 32}°F");
+#endregion
