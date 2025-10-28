@@ -1,0 +1,15 @@
+C:\workspace\C--START\EstruturaDeControle\bin\Debug\net8.0\EstruturaDeControle.exe
+C:\workspace\C--START\EstruturaDeControle\bin\Debug\net8.0\EstruturaDeControle.deps.json
+C:\workspace\C--START\EstruturaDeControle\bin\Debug\net8.0\EstruturaDeControle.runtimeconfig.json
+C:\workspace\C--START\EstruturaDeControle\bin\Debug\net8.0\EstruturaDeControle.dll
+C:\workspace\C--START\EstruturaDeControle\bin\Debug\net8.0\EstruturaDeControle.pdb
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.GeneratedMSBuildEditorConfig.editorconfig
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.AssemblyInfoInputs.cache
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.AssemblyInfo.cs
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.csproj.CoreCompileInputs.cache
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.sourcelink.json
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.dll
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\refint\EstruturaDeControle.dll
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.pdb
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\EstruturaDeControle.genruntimeconfig.cache
+C:\workspace\C--START\EstruturaDeControle\obj\Debug\net8.0\ref\EstruturaDeControle.dll
